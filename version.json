@@ -1,9 +1,16 @@
 {
-    "latest": "alpha_1.3.5b",
-    "news": "Adventure Update już wyszedł! W niedzieje wyjdzie jego druga część, kompletnie zmieniająca system XP!",
+    "latest": "alpha_1.3.7",
+    "news": "Druga część Adventure Update! Nowy wygląd gracza i wiele biomów!",
 
     "versions": [
 
+        {
+            "id": "alpha_1.3.7",
+            "version": "alpha_1.3.7",
+            "version_number": 5,
+            "download_url": "https://github.com/Cactoking/pokminer-new_ver/releases/download/alpha-1.3.7/PokMiner.Alpha.1.3.7.exe"
+        },
+        
         {
             "id": "alpha_1.3.5b",
             "version": "alpha_1.3.5b",
