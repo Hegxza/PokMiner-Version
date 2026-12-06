@@ -13,23 +13,23 @@
             "downloads": {
                 "windows-x64": {
                     "url": "https://github.com/Hegxza/Pokminer-Releases/releases/download/alpha-1.4.0/PokMiner-windows-x64.zip",
-                    "sha256": "a9763b27179c289f4274615990e2e53c42d8392dba64b0e2812bd8c339324397"
+                    "sha256": "62af4cb5bf4e31922c8ee1e517591c5834c25edb13be26bece8ef4c722b84d62"
                 },
                 "windows-x86": {
                     "url": "https://github.com/Hegxza/Pokminer-Releases/releases/download/alpha-1.4.0/PokMiner-windows-x86.zip",
-                    "sha256": "1497c1d7f0145c761fc0eb53e53bba8a70883c47e8a4750254e9fef89cb7863f"
+                    "sha256": "534046c4a7f9902f4fb4fa634876fe0913909c3719e20171c82d8abe9eb671f8"
                 },
                 "linux-x64": {
                     "url": "https://github.com/Hegxza/Pokminer-Releases/releases/download/alpha-1.4.0/PokMiner-linux-x64.zip",
-                    "sha256": "bbe5006f35a4c2adfb90e1e1425aa9b1c100b2d0e1f9dcb4925cfad63f4f0c9c"
+                    "sha256": "465abbc5137756884367ff77e0e63aa032f79aa54b127f81044474747bdd35c4"
                 },
                 "macos-x64": {
                     "url": "https://github.com/Hegxza/Pokminer-Releases/releases/download/alpha-1.4.0/PokMiner-macos-x64.zip",
-                    "sha256": "970ac08d7c5ac3ab09ad7b327b88c4cc639b8c93814e6cd217446908c6e77556"
+                    "sha256": "62af4cb5bf4e31922c8ee1e517591c5834c25edb13be26bece8ef4c722b84d62"
                 },
                 "macos-arm64": {
                     "url": "https://github.com/Hegxza/Pokminer-Releases/releases/download/alpha-1.4.0/PokMiner-macos-arm64.zip",
-                    "sha256": "b0d3e71006332339db8591c003c6c11dd59d00edc0d22983c21bc9fe3ecda1b6"
+                    "sha256": "b843f61ae64e58b586be9fdaeb148ddbf01a8cab2e88214603075a8bd2397e5a"
                 }
             }
         },
